@@ -1,0 +1,8 @@
+{
+  "name": "مدير الديون الذكي SMS",
+  "description": "تطبيق مالي لإدارة الديون والعملاء بنمط محفظة جيب الحزمي واستيراد قواعد بيانات دفتر الحسابات .db وإرسال رسائل التذكير التلقائية عبر SMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
